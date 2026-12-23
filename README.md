@@ -1,10 +1,27 @@
-- 👋 Hi, I’m Avinash Kumar @Avin1292
-- 👀 I’m interested in Learning automation and new tech stacks
-- 🌱 I’m currently learning Artificial learning and Machine learning
-- 💞️ I’m looking to collaborate on Automation and new projects
-- 📫 How to reach me avinash.kumar1230@gmail.com
+# Avinash Kumar
 
-<!---
-Avin1292/Avin1292 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Co-founder & CPTO, [The Verdure](https://theverdure.com)** · Gurugram, India
+
+I build AI-native companies and the systems that run them. At The Verdure, a circular, Earth-first lifestyle brand, I lead product and technology. Every piece carries a digital passport that records who grew it, who made it and who mends it.
+
+### What I work on
+
+- **AI-native operations**: agents running company functions from day one
+- **Product passports and traceability**: provenance from farm to custodian
+- **Platform, cloud and security**: architecture built to scale and to be audited
+
+### Background
+
+- **StoneX**, Group CTO: technology, robotics and building systems for a luxury brand; AI patents
+- **American Express**: concierge and risk platforms
+- **Google**
+- Supply chain and distribution systems, from middle-mile to last-mile delivery
+
+### Credentials
+
+- MIT Post Graduate Certificate in Cybersecurity
+- Caltech Post Graduate Program in Cloud Computing
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/avinash-kumar-ab406bb9/) · [theverdure.com](https://theverdure.com)

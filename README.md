@@ -12,10 +12,10 @@ I build AI-native companies and the systems that run them. At The Verdure, a cir
 
 ### Background
 
-- **StoneX**, Group CTO: technology, robotics and building systems for a luxury brand; AI patents
-- **American Express**: concierge and risk platforms
-- **Google**
-- Supply chain and distribution systems, from middle-mile to last-mile delivery
+- **StoneX Global**, Group CTO/CIO: technology, robotics and building systems for a luxury brand; AI patents
+- **American Express**: Director concierge and risk platforms
+- **Google** Waymo Project Leader
+- **Grab** Supply chain and distribution systems, from middle-mile to last-mile delivery
 
 ### Credentials
 
